@@ -39,7 +39,7 @@
 
 ## 🌟 About Relys Userbot
 
-**Relys** is an advanced, high-performance, and modular **Telegram userbot** developed by **ZavozDevs**, powered by Python 3 and asynchronous [Telethon](https://github.com/LonamiWebs/Telethon).
+**Relys** is a hobby fork of [Elys](https://github.com/ZavozDevs/Elys) — a modular **Telegram userbot**.
 
 Whether you want to automate routine messaging, manage groups and channels, add interactive inline widgets, or run custom plugins, **Relys Userbot** delivers unmatched flexibility and speed. It comes with out-of-the-box compatibility for **Hikka**, **Friendly-Telegram (FTG)**, and **GeekTG** modules.
 
