@@ -14,7 +14,7 @@
       <img src="https://img.shields.io/github/issues-raw/onhyp3/Relys" alt="Open Issues">
     </a>
     <a href="https://github.com/onhyp3/Relys/blob/main/LICENSE">
-      <img src="https://img.shields.io/github/license/onhyp3/Relys" alt="License">
+      <img src="https://img.shields.io/badge/license-MIT-green.svg" alt="License">
     </a>
     <a href="https://www.python.org/">
       <img src="https://img.shields.io/badge/Python-3.10%2B-blue.svg?logo=python" alt="Python 3.10+">
