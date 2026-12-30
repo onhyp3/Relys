@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/onhyp3/Relys/main/rrelys_userbot/start_cmd.png" alt="Relys Banner">
+  <img src="https://raw.githubusercontent.com/onhyp3/Relys/main/relys_userbot/start_cmd.png" alt="Relys Banner">
   <h1>Relys Userbot</h1>
   <p><b>Next-generation modular Telegram userbot with enhanced security, rich inline UI, and modern features.</b></p>
   
