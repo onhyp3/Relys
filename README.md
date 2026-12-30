@@ -49,7 +49,7 @@ Whether you want to automate routine messaging, manage groups and channels, add 
 - 🎨 **Modern Interactive UI:** Rich inline keyboards, menus, dynamic galleries, and full support for the latest Telegram features (forums, topics, reactions).
 - 🛡️ **Enhanced Security:** Native API firewall, entity caching, permission safeguards, and malicious module detection.
 - 🔄 **Full Compatibility:** Run your favorite modules from Hikka, FTG, and GeekTG without modifications.
-- ☁️ **Cloud Ready:** Deploy anywhere in minutes — VPS, Docker, WSL, Android (UserLAnd / Termux), or 1-click cloud hosting via **RnHost**.
+- ☁️ **Cloud Ready:** Deploy anywhere in minutes — VPS, Docker, WSL, Android (UserLAnd / Termux), or cloud hosting via [velt.rooni.dev](https://velt.rooni.dev).
 
 ---
 
@@ -170,14 +170,14 @@ python3 -m elys
   > **🪐 Voila! You have installed Relys on Termux.**
 </details>
 
-### Official Cloud Hosting
+### Recommended Hosting
 <details>
-<summary><b>❤️🔥 RnHost (1-Click Deployment)</b></summary>
+<summary><b>velt.rooni.dev</b></summary>
   
-  1. Open [host.rooni.dev](https://host.rooni.dev)
+  1. Open [velt.rooni.dev](https://velt.rooni.dev)
   2. Deploy **🌟 Relys Userbot**
   3. Enter your account details to log in.
-  > **Easy, fast and 24/7 cloud hosting for Relys!**
+  > We recommend [velt.rooni.dev](https://velt.rooni.dev) for hosting.
 
 </details>
 
@@ -226,7 +226,7 @@ python3 -m elys
 | Platform | Link |
 |----------|------|
 | **Telegram Support & Chat** | [@RelysTalk](https://t.me/RelysTalk) |
-| **Cloud Hosting** | [host.rooni.dev](https://host.rooni.dev) |
+| **Recommended Hosting** | [velt.rooni.dev](https://velt.rooni.dev) |
 | **Bug Reports & Issues** | [GitHub Issues](https://github.com/onhyp3/Relys/issues) |
 
 ---
