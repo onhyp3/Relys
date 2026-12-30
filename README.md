@@ -19,9 +19,6 @@
     <a href="https://www.python.org/">
       <img src="https://img.shields.io/badge/Python-3.10%2B-blue.svg?logo=python" alt="Python 3.10+">
     </a>
-    <a href="https://t.me/RelysTalk">
-      <img src="https://img.shields.io/badge/Telegram-Chat-2ca5e0.svg?logo=telegram" alt="Telegram Chat">
-    </a>
     <a href="https://github.com/psf/black">
       <img src="https://img.shields.io/badge/code%20style-black-000000.svg" alt="Code Style: Black">
     </a>
