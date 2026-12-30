@@ -221,16 +221,6 @@ python3 -m elys
 
 ---
 
-## 💬 Community & Support
-
-| Platform | Link |
-|----------|------|
-| **Telegram Support & Chat** | [@RelysTalk](https://t.me/RelysTalk) |
-| **Recommended Hosting** | [velt.rooni.dev](https://velt.rooni.dev) |
-| **Bug Reports & Issues** | [GitHub Issues](https://github.com/onhyp3/Relys/issues) |
-
----
-
 ## ⚠️ Usage Disclaimer
 
 > This project is provided as-is. The developer takes **NO responsibility** for:
@@ -248,6 +238,4 @@ python3 -m elys
 
 ## 🙏 Acknowledgements & Credits
 
-- [**Codrago**](https://github.com/coddrago) for [Heroku Userbot](https://github.com/coddrago/Heroku)
-- [**Hikari**](https://gitlab.com/hikariatama) for [Hikka Userbot](https://github.com/hikariatama/hikka) (project foundation)
-- [**Lonami**](https://t.me/lonami) for [Telethon](https://codeberg.org/Lonami/Telethon)
+- **[Elys](https://github.com/ZavozDevs/Elys) by [ZavozDevs](https://github.com/ZavozDevs)** — the foundation this project is built upon.
